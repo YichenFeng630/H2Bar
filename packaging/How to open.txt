@@ -1,0 +1,19 @@
+H2Bar
+A system monitor for your menu bar, as light as hydrogen:
+memory, CPU, GPU and battery, using only about 0.04% of one
+CPU core and 13 MB of memory in the background.
+
+
+INSTALL
+1. Drag H2Bar to the Applications folder.
+2. Open it from Applications. macOS blocks it the first time, because
+   this free app is not notarized by Apple. Click Done.
+3. Open System Settings > Privacy & Security and scroll down to Security.
+4. Next to the message about H2Bar, click Open Anyway and confirm.
+
+You only need to do this once. A number such as 65% then appears in the
+menu bar at the top right. Click it for details.
+
+Only do this if you downloaded H2Bar from its GitHub page.
+
+Requires a Mac with Apple silicon and macOS 14 or later.
